@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="Device Inventory" language="en" table="x_2145287_device_0_device_inventory">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>Device Inventory</label>
+            <language>en</language>
+            <name>x_2145287_device_0_device_inventory</name>
+            <plural>Device Inventories</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-10-09 12:40:08</sys_created_on>
+            <sys_id>6673f98683fb0f9044becaa6feaad353</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Device Inventory</sys_name>
+            <sys_package display_value="Device Management" source="x_2145287_device_0">ee6ce90a83bb0f9044becaa6feaad349</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Device Management">ee6ce90a83bb0f9044becaa6feaad349</sys_scope>
+            <sys_update_name>sys_documentation_x_2145287_device_0_device_inventory__en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-10-09 12:40:08</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
