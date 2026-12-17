@@ -53,7 +53,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-10-09 12:40:08</sys_created_on>
-        <sys_id>7a73f98683fb0f9044becaa6feaad3a4</sys_id>
         <sys_name>Number</sys_name>
         <sys_package display_value="Device Management" source="x_2145287_device_0">ee6ce90a83bb0f9044becaa6feaad349</sys_package>
         <sys_policy/>

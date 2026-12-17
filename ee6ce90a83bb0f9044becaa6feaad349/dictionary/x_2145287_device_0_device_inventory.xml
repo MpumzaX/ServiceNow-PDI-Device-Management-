@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="fcfe6d4e83bb0f9044becaa6feaad39c" label="Device Inventory" max_length="40" name="x_2145287_device_0_device_inventory" type="collection">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Accessories Given" max_length="40" name="u_accessories_given" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Charger" sequence="0" value="charger"/>
+                <element inactive_on_update="false" label="Mouse" sequence="1" value="mouse"/>
+                <element inactive_on_update="false" label="Other" sequence="2" value="other"/>
+            </choice>
+        </element>
+        <element label="Device is New" max_length="40" name="device_is_new" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Device Type" max_length="40" name="device_type" type="string">
+            <choice>
+                <element inactive="true" inactive_on_update="true" label="Ipad" sequence="0" value="Ipad"/>
+                <element inactive_on_update="false" label="Dell Laptop" sequence="0" value="Dell Laptop"/>
+                <element inactive_on_update="false" label="Mac Laptop" sequence="1" value="Mac Laptop"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Condition Description" max_length="100" name="condition_description" type="string"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Distribution Date" max_length="255" name="distribution_date" type="glide_date"/>
+        <element attributes="encode_utf8=false" label="Assigned To" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" label="Serial Number" max_length="100" name="serial_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Exceutive Notes" max_length="100" name="exceutive_notes" type="string"/>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+    </element>
+</database>

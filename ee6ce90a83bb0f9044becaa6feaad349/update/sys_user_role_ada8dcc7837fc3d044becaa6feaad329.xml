@@ -4,7 +4,7 @@
         <can_delegate>true</can_delegate>
         <description>Granted to the Now Dev Notes Admin users.</description>
         <elevated_privilege>false</elevated_privilege>
-        <federated_id/>
+        <federated_id>8Z8/fFjDCRl70wpQME2LjrB4tqmj1eY8RiY3rLZhYZQ=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_2145287_device_0.ndn_admin</name>

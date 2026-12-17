@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="3ad5b083837307d044becaa6feaad3b6" label="Device Request" max_length="40" name="x_2145287_device_0_device_request" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Reason for Device Request" max_length="255" name="reason_for_device_request" type="string"/>
+        <element attributes="encode_utf8=false" label="Requester Name" max_length="32" name="requester_name" reference="sys_user" type="reference"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Requested Device Type" max_length="40" name="requested_device_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Dell Laptop" sequence="0" value="dell laptop"/>
+                <element inactive_on_update="false" label="Mac Laptop" sequence="1" value="mac laptop"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" label="Executive Approval Notes" max_length="1000" name="executive_approval_notes" type="string"/>
+        <index name="index">
+            <element name="requester_name"/>
+        </index>
+    </element>
+</database>

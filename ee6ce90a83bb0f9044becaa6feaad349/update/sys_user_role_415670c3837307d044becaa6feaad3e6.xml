@@ -4,7 +4,7 @@
         <can_delegate>true</can_delegate>
         <description/>
         <elevated_privilege>false</elevated_privilege>
-        <federated_id/>
+        <federated_id>R62xuw544TbufkVAMGyIstV4Ri/02AHGWIchWxapMfs=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_2145287_device_0.device_request_user</name>
